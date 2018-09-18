@@ -44,9 +44,9 @@ Th	9:30-11:20	FSH 213
 
 ---
 
-##Getting Started
+## Getting Started
 
-###Please get an account with following online services:
+### Please get an account with following online services:
 
 * [GitHub](https://github.com)
 * [Cyverse](http://www.cyverse.org/)
@@ -54,7 +54,7 @@ Th	9:30-11:20	FSH 213
 * [SageMath Cloud](https://cloud.sagemath.com)
 * [Galaxy](https://usegalaxy.org)
 
-###Please review these webpages:
+### Please review these webpages:
 
 * [Markdown](https://help.github.com/articles/markdown-basics/)
 * [Jupyter](https://jupyter.org/) -  formerly IPython Notebook
@@ -64,7 +64,7 @@ Th	9:30-11:20	FSH 213
 ---
 
 
-##Computing Environments and Software
+## Computing Environments and Software
 This course will be taught using personal computers of students. This approach (as opposed to using virtual machines in the cloud) has its disadvantages and advantages.  
 
 Any modern laptop should work fine. There will be some analysis that we will not complete during the course (given time constraints), however students should be able to clearly understand how to carryout the analysis. We will also be introducing students to cloud based options. Generally speaking, what we will be doing is more straightforward to do on Unix based machines, (Linux and MacOSx) though we will also show students Windows-centric solutions.
