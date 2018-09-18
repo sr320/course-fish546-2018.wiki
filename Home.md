@@ -201,19 +201,6 @@ _Likely only available for Linux and Mac OS_
 
 To download the software you will need to register. See <https://www.broadinstitute.org/software/igv/log-in>.
 
----
-
-### More Software
-
-**There are a number of programs that will be used that we might not actually run at full production level during the course given time and or processor constraints**. It would be fine to install these to get familar with parameters
-
-- [BSMAP](https://code.google.com/p/bsmap/)
-- [Trinity](https://github.com/trinityrnaseq/trinityrnaseq/wiki)
-- [Tophat](https://ccb.jhu.edu/software/tophat/index.shtml)
-- [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
-- [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
-- [Trim Galore]()
-
 
 ---
 
@@ -221,10 +208,5 @@ Here is a list of free web services we will likely use during the course
 
 - [DAVID](https://david.ncifcrf.gov/)    
 - [Revigo](http://revigo.irb.hr/)
-
----
-
-
-
 
 ---
