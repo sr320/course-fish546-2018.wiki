@@ -49,9 +49,6 @@ Th	9:30-11:20	FSH 213
 ### Please get an account with following online services:
 
 * [GitHub](https://github.com)
-* [Cyverse](http://www.cyverse.org/)
-* [SQLShare](https://sqlshare.escience.washington.edu)
-* [SageMath Cloud](https://cloud.sagemath.com)
 * [Galaxy](https://usegalaxy.org)
 
 ### Please review these webpages:
@@ -65,6 +62,7 @@ Th	9:30-11:20	FSH 213
 
 
 ## Computing Environments and Software
+
 This course will be taught using personal computers of students. This approach (as opposed to using virtual machines in the cloud) has its disadvantages and advantages.  
 
 Any modern laptop should work fine. There will be some analysis that we will not complete during the course (given time constraints), however students should be able to clearly understand how to carryout the analysis. We will also be introducing students to cloud based options. Generally speaking, what we will be doing is more straightforward to do on Unix based machines, (Linux and MacOSx) though we will also show students Windows-centric solutions.
@@ -114,6 +112,7 @@ We will use [Markdown](https://help.github.com/articles/markdown-basics/).  Belo
 
 **Mac OS X**
 
+- [Atom](https://atom.io/)
 - [Byword](http://bywordapp.com/)
 - [Mou](http://25.io/mou/)
 
@@ -181,6 +180,11 @@ Install R by downloading and running [this .pkg file](http://cran.r-project.org/
 **Linux**
 
 You can download the binary files for your distribution from [CRAN](http://www.rstudio.com/ide/download/desktop). Or you can use your package manager (e.g. for Debian/Ubuntu run `sudo apt-get install r-base` and for Fedora run `sudo yum install R`). Also, please install the [RStudio IDE](http://www.rstudio.com/ide/download/desktop).
+
+
+#### Introductory R Course
+
+If you are new to R or would like a refresher have a look at the material for [Data Science for SAFS](https://sr320.github.io/course-fish497-2018/schedule/).
 
 ---
 
