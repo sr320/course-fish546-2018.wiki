@@ -182,9 +182,9 @@ Install R by downloading and running [this .pkg file](http://cran.r-project.org/
 You can download the binary files for your distribution from [CRAN](http://www.rstudio.com/ide/download/desktop). Or you can use your package manager (e.g. for Debian/Ubuntu run `sudo apt-get install r-base` and for Fedora run `sudo yum install R`). Also, please install the [RStudio IDE](http://www.rstudio.com/ide/download/desktop).
 
 
-#### Introductory R Course
+#### Introductory R Material
 
-If you are new to R or would like a refresher have a look at the material for [Data Science for SAFS](https://sr320.github.io/course-fish497-2018/schedule/).
+If you are new to R or would like a refresher have a look at the material for [Data Science for SAFS](https://sr320.github.io/course-fish497-2018/schedule/). And check out **R for Data Science** by Garrett Grolemund and Hadley Wickham. A version of the textbook is available free online: http://r4ds.had.co.nz/
 
 ---
 
