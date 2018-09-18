@@ -7,7 +7,7 @@ Th	9:30-11:20	FSH 213
 
 | Week | Description | Reading |  Quiz
 | ------ | ----------- | ------ | ----------- |
-| [zero](http://sr320.github.io/course-fish546-2016/00-Notes/)   | [Biology](https://github.com/sr320/course-fish546-2016/blob/master/00-Notes/BioInfo_Intro.pdf), Course Framework, Getting set-up   |  Preface xiii-xxv; How to Learn Bioinformatics 1-18 | [Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%200%22%20)
+| [zero](http://sr320.github.io/course-fish546-2018/00-Notes/)   | [Biology](https://github.com/sr320/course-fish546-2018/blob/master/00-Notes/BioInfo_Intro.pdf), Course Framework, Getting set-up   |  Preface xiii-xxv; How to Learn Bioinformatics 1-18 | [Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%200%22%20)
 | [one](http://sr320.github.io/course-fish546-2016/01-Notes/)   | [Bash](https://github.com/sr320/course-fish546-2016/blob/master/01-Notes/Tutorials/Navigating-commandline.md), version control, Project Set-up |  Setting Up and Managing a Bioinformatics Project 21-35; Remedial Unix Shell 37-54 |  [Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%201%22%20)
 | [two](http://sr320.github.io/course-fish546-2016/02-Notes/) | [Jupyter](https://wp.sanger.ac.uk/barrettgroup/2016/03/10/how-jupyter-notebooks-will-improve-your-computational-life/), [Annotation](https://github.com/sr320/course-fish546-2016/blob/master/jupyter-nbs/003-Local-Blast.ipynb)  | Retrieving Bioinformatics Data 109-124, Unix Data tools 125-168 | [Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%202%22%20)
 | [three](http://sr320.github.io/course-fish546-2016/03-Notes/)   | Projects  |  Working with Sequence Data 339-354 | [Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%203%22%20)
@@ -15,9 +15,9 @@ Th	9:30-11:20	FSH 213
 | [five](http://owl.fish.washington.edu/fish546/course-fish546-2016_ncRNA_CGE.pptx) | [lncRNA miRNA](https://github.com/sr320/course-fish546-2016/tree/master/05-Notes/papers)  | Working with Remote Machines 57-66 | [Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%205%22%20)
 | [six](http://sr320.github.io/course-fish546-2016/06-Notes/)   | DNA methylation  | [Gavery Slides](https://github.com/sr320/course-fish546-2016/blob/master/06-Notes/Bioinformatics_PartB_Bioinformatics.pdf) |[Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%206%22%20)
 | [seven](http://sr320.github.io/course-fish546-2016/07-Notes/)   | Genome Browser  |  Working with Alignment Data 355-383, Working with Range Data 329-338 |[Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%207%22%20)
-| eight | Holiday  |  :turkey: :turkey: 🌽 🍰 💻 
+| eight | Holiday  |  :turkey: :turkey: 🌽 🍰 💻
 | [nine](http://sr320.github.io/course-fish546-2016/09-Notes/)  | SNP | Bioinformatics Shell Scripting, Writing Pipelines 395-423 | [Questions](https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%209%22%20)
-| ten  | Projects  | 
+| ten  | Projects  |
 
 🔺 _subject to change based on guest availability_
 
@@ -36,7 +36,7 @@ Th	9:30-11:20	FSH 213
 
 ## Grading
 - Quizzes (10✖️3) = 30  **DUE Friday Midnight**
-- Project Progress (10✖️3) = 30 **DUE Friday Midnight** 
+- Project Progress (10✖️3) = 30 **DUE Friday Midnight**
 - Draft Product (Week 5) = 15
 - Final Product (Week 10) = 25     
 ➡️ [_conversion_](https://raw.githubusercontent.com/sr320/LabDocs/master/GradeScale.txt)
@@ -50,15 +50,15 @@ Th	9:30-11:20	FSH 213
 
 * [GitHub](https://github.com)
 * [Cyverse](http://www.cyverse.org/)
-* [SQLShare](https://sqlshare.escience.washington.edu) 
-* [SageMath Cloud](https://cloud.sagemath.com) 
+* [SQLShare](https://sqlshare.escience.washington.edu)
+* [SageMath Cloud](https://cloud.sagemath.com)
 * [Galaxy](https://usegalaxy.org)
 
 ###Please review these webpages:
 
 * [Markdown](https://help.github.com/articles/markdown-basics/)
 * [Jupyter](https://jupyter.org/) -  formerly IPython Notebook
-* [IGV](http://www.broadinstitute.org/igv/) 
+* [IGV](http://www.broadinstitute.org/igv/)
 
 
 ---
@@ -72,7 +72,7 @@ Any modern laptop should work fine. There will be some analysis that we will not
 ---
 
 ### Text Editors
-A good text editor will be very useful. There are several built in options with nano recommended by [Software Carpentry](https://software-carpentry.org/). For this course I suggest stand alone applications. 
+A good text editor will be very useful. There are several built in options with nano recommended by [Software Carpentry](https://software-carpentry.org/). For this course I suggest stand alone applications.
 
 **Windows**
 
@@ -135,14 +135,14 @@ The default shell in all versions of Mac OS X is bash, so no need to install any
 
 **Linux**
 
-The default shell is usually Bash, but if your machine is set up differently you can run it by opening a terminal and typing `bash`. 
+The default shell is usually Bash, but if your machine is set up differently you can run it by opening a terminal and typing `bash`.
 
 **Note you should be able to run bash shell on any platform within Jupyter, once installed**
 
 ---
 
 ### GitHub Local Clients
-We will be using GitHub, a Web-based Git repository hosting service. It offers distributed revision control of Git as well as adding its own features. 
+We will be using GitHub, a Web-based Git repository hosting service. It offers distributed revision control of Git as well as adding its own features.
 
 - [GitHub Desktop](https://desktop.github.com/) is available for Mac and Windows
 
@@ -163,7 +163,7 @@ On a Mac, there is a stand alone version of the notebook - [Pineapple](https://n
 
 The newest version of BLAST+ for all operating systems is available @ <ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/>
 
---- 
+---
 
 ### R
 _R is a programming language that is especially powerful for data exploration, visualization, and statistical analysis._
@@ -187,7 +187,7 @@ You can download the binary files for your distribution from [CRAN](http://www.r
 ### Bedtools
 "Collectively, the bedtools utilities are a swiss-army knife of tools for a wide-range of genomics analysis tasks"
 
-Available for download @ <https://github.com/arq5x/bedtools2/releases> 
+Available for download @ <https://github.com/arq5x/bedtools2/releases>
 _Likely only available for Linux and Mac OS_
 
 ---
@@ -199,7 +199,7 @@ To download the software you will need to register. See <https://www.broadinstit
 
 ---
 
-### More Software 
+### More Software
 
 **There are a number of programs that will be used that we might not actually run at full production level during the course given time and or processor constraints**. It would be fine to install these to get familar with parameters
 
@@ -224,5 +224,3 @@ Here is a list of free web services we will likely use during the course
 
 
 ---
-
-
