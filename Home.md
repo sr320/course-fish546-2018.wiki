@@ -8,7 +8,7 @@ Th	9:30-11:20	FSH 213
 | Week | Description | Reading |  Quiz
 | ------ | ----------- | ------ | ----------- |
 | [zero](http://sr320.github.io/course-fish546-2018/00-Notes/)   | [Biology](https://github.com/sr320/course-fish546-2018/blob/master/00-Notes/BioInfo_Intro.pdf), Course Framework, Getting set-up   |  Preface xiii-xxv; <br> How to Learn Bioinformatics 1-18; <br> Roberts and Gavery (2018) [_Opportunities in Functional Genomics: A Primer on Lab and Computational Aspects_](http://eagle.fish.washington.edu/whale/pub/jsr37309_1r8rd0.pdf) |  [Questions](https://github.com/sr320/course-fish546-2018/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%200%22%20)
-| [one](http://sr320.github.io/course-fish546-2018/01-Notes/)   | [Bash](https://github.com/sr320/course-fish546-2018/blob/master/01-Notes/Tutorials/Navigating-commandline.md), version control, Project Set-up |  Setting Up and Managing a Bioinformatics Project 21-35; <br> Remedial Unix Shell 37-54 |  [Questions](~https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%201%22%20)
+| [one](http://sr320.github.io/course-fish546-2018/01-Notes/) <br> _video_  | [Bash](https://github.com/sr320/course-fish546-2018/blob/master/01-Notes/Tutorials/Navigating-commandline.md), version control, Project Set-up |  Setting Up and Managing a Bioinformatics Project 21-35; <br> Remedial Unix Shell 37-54 |  [Questions](~https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%201%22%20)
 | [two](~http://sr320.github.io/course-fish546-2016/02-Notes/) | [Jupyter](~https://wp.sanger.ac.uk/barrettgroup/2016/03/10/how-jupyter-notebooks-will-improve-your-computational-life/), [Annotation](~https://github.com/sr320/course-fish546-2016/blob/master/jupyter-nbs/003-Local-Blast.ipynb)  | Retrieving Bioinformatics Data 109-124, Unix Data tools 125-168 | [Questions](~https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%202%22%20)
 | [three](~http://sr320.github.io/course-fish546-2016/03-Notes/)   | Projects  |  Working with Sequence Data 339-354 | [Questions](~https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%203%22%20)
 | [four](~http://sr320.github.io/course-fish546-2016/04-Notes/)  | RNA-seq  | Git for Scientists 67-83 | [Questions](~https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%204%22%20)
@@ -35,6 +35,7 @@ Th	9:30-11:20	FSH 213
 [@uw](https://drive.google.com/a/uw.edu/file/d/0BwVK83sm6XQGWGNZUmlLckdZU1E/view?usp=sharing)
 
 ## Grading
+
 - Quizzes (10✖️3) = 30  **DUE Friday Midnight**
 - Project Progress (10✖️3) = 30 **DUE Friday Midnight**
 - Draft Product (Week 5) = 15
@@ -152,7 +153,7 @@ Formerly IPython Notebook
 
 Installation instructions are available [here](http://jupyter.readthedocs.org/en/latest/install.html). If you are new to Python and Jupyter, it is recommended you use [Anaconda](http://jupyter.readthedocs.org/en/latest/install.html#if-you-are-new-to-python-and-jupyter).  
 
-On a Mac, there is a stand alone version of the notebook - [Pineapple](https://nwhitehead.github.io/pineapple/)
+
 
 ---
 
