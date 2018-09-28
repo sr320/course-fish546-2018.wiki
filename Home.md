@@ -127,7 +127,30 @@ _Bash is a commonly-used shell that gives you the power to do simple tasks more 
 
 **Windows**
 
-Download the Git for Windows [installer](https://git-for-windows.github.io/). Run the installer. Important: on the 6th page of the installation wizard (the page titled `Configuring the terminal emulator...`) select `Use Windows' default console window`. This will provide you with both Git and Bash in the Git Bash program.
+Download the Git for Windows [installer](https://git-for-windows.github.io/). Run the installer.  This will provide you with both Git and Bash in the Git Bash program.
+
+_Detailed Instructions_
+
+[Video Tutorial](https://www.youtube.com/watch?v=339AEqk9c-8)    
+Download the Git for Windows [installer](https://git-for-windows.github.io/).    
+Run the installer and follow the steps bellow:    
+1. Click on "Next".    
+2. Click on "Next".     
+3. **Keep "Use Git from the Windows Command Prompt" selected and click on "Next".** If you forgot to do this programs that you need for the workshop will not work properly. If this happens rerun the installer and select the appropriate option.    
+4. Click on "Next".
+5. **Keep "Checkout Windows-style, commit Unix-style line endings" selected and click on "Next".**    
+6. **Keep "Use Windows' default console window" selected and click on "Next".**
+7. Click on "Install".
+8. Click on "Finish".    
+
+If your "HOME" environment variable is not set (or you don't know what this is):    
+1. Open command prompt (Open Start Menu then type `cmd` and press [Enter])
+2. Type the following line into the command prompt window exactly as shown:
+`setx HOME "%USERPROFILE%"``
+3. Press [Enter], you should see `SUCCESS: Specified value was saved.``
+4. Quit command prompt by typing `exit` then pressing [Enter
+
+This will provide you with both Git and Bash in the Git Bash program.
 
 **Mac OS X**
 
