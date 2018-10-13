@@ -36,8 +36,8 @@ Th	9:30-11:20	FSH 213
 
 ## Grading
 
-- Quizzes (10✖️3) = 30  **DUE Friday Midnight**  _Weekly_
-- Project Progress (10✖️3) = 30 **DUE Friday Midnight** _Weekly_
+- [Quizzes](https://github.com/sr320/course-fish546-2018/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Aquiz+) (10✖️3) = 30  **DUE Friday Midnight**  _Weekly_
+- [Project Progress](https://github.com/sr320/course-fish546-2018/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3Aproject-progress+) (10✖️3) = 30 **DUE Friday Midnight** _Weekly_
 - Draft Product (Week 5) = 15
 - Final Product (Week 10) = 25     
 ➡️ [_conversion_](https://raw.githubusercontent.com/sr320/LabDocs/master/GradeScale.txt)
