@@ -16,8 +16,8 @@ Th	9:30-11:20	FSH 213
 | [six](http://sr320.github.io/course-fish546-2018/06-Notes/)   | R and find_xargs  | Bioinformatics Shell Scripting, Writing Pipelines 395-423 |[Questions](https://github.com/sr320/course-fish546-2018/milestone/7) | <br> [_video-Tues_](https://washington.zoom.us/recording/share/0_zs1e0xN6s3NK7_GQqYgYVgdkFdY5n6uGaw5cNFYxKwIumekTziMw) <br> [_video-Th_](https://washington.zoom.us/recording/share/PvldGd-98wtDRd2h452tlCOdGkIo6QYkZYMZs1QPFeOwIumekTziMw)
 | [seven](http://sr320.github.io/course-fish546-2018/07-Notes/)   | Genome Browser  |  Working with Alignment Data 355-383, Working with Range Data 329-338 |[Questions](https://github.com/sr320/course-fish546-2018/milestone/8)
 | eight | Holiday  |  :turkey: :turkey: 🌽 🍰 💻
-| [nine](~http://sr320.github.io/course-fish546-2016/09-Notes/)  | SNP | Bioinformatics Shell Scripting, Writing Pipelines 395-423 | [Questions](~https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%209%22%20)
-| ten  | Projects  |
+| [nine](~http://sr320.github.io/course-fish546-2016/09-Notes/)  | Visualize | Condsidering best ways to summarize your effort | [Questions](~https://github.com/sr320/course-fish546-2016/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Aquiz%20milestone%3A%22Week%209%22%20)
+| ten  | Projects  | Presentations | [Questions](https://github.com/sr320/course-fish546-2018/milestone/11) |
 
 🔺 _subject to change based on guest availability_
 
