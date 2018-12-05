@@ -17,7 +17,7 @@ Th	9:30-11:20	FSH 213
 | [seven](http://sr320.github.io/course-fish546-2018/07-Notes/)   | Genome Browser  |  Working with Alignment Data 355-383, Working with Range Data 329-338 |[Questions](https://github.com/sr320/course-fish546-2018/milestone/8) | [_video-Tues_](https://washington.zoom.us/recording/share/QZBkFnMjtSj1zmpAMC8m-4lnNGU27HPTnd0byDIoO7CwIumekTziMw)
 | eight | Holiday  |  :turkey: :turkey: 🌽 🍰 💻 | No Questions | [_video-Tues_](https://washington.zoom.us/recording/share/FlNEkkeqD4zg0xjV0YA0WZOn9RTaWw_CNSkN6f43ZLKwIumekTziMw)
 | [nine](~http://sr320.github.io/course-fish546-2016/09-Notes/)  | Visualize | Considering best ways to summarize your effort | [Questions](https://github.com/sr320/course-fish546-2018/milestone/9) | [_video_Tues_](https://washington.zoom.us/recording/detail?meeting_id=qS62%2FYR5SCqYeOj%2BMAaHbA%3D%3D) <br> [_audio_Thurs_](https://washington.zoom.us/recording/share/R_hNY4ShhOQvLTorQksi0bo6CUvK31htjbIFIJ54L40)
-| ten  | Projects  | Presentations | [Questions](https://github.com/sr320/course-fish546-2018/milestone/11) | [*video_Tues*](http://gannet.fish.washington.edu/seashell/snaps/GMT20181204-231418_Steven-Rob_1600x1024.mp4)
+| ten  | Projects  | Presentations | [Questions](https://github.com/sr320/course-fish546-2018/milestone/11) | [**video_Tues**](http://gannet.fish.washington.edu/seashell/snaps/GMT20181204-231418_Steven-Rob_1600x1024.mp4)
 
 🔺 _subject to change based on guest availability_
 
